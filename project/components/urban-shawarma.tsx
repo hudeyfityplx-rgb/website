@@ -53,6 +53,6 @@ function Footer() {
 }
 
 export default function UrbanShawarma() {
-  const [badgeVisible, setBadgeVisible] = useState(true)
-  return <><main><Hero/><Marquee/><Menu/><Story/><Visit/></main><Footer/>{badgeVisible && <aside className="base-badge"><span className="badge-dot"/> Edit with <b>Base44</b><button aria-label="Close badge" onClick={() => setBadgeVisible(false)}><X size={14}/></button></aside>}</>
+ 
+  return <><main><Hero/><Marquee/><Menu/><Story/><Visit/></main><Footer/></>
 }
