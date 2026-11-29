@@ -1,0 +1,1 @@
+npm create sanity@latest -- --project gqqgln3b --dataset production --template clean
