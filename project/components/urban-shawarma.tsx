@@ -16,7 +16,12 @@ const menuItems = [
   { category: 'SNACKS & SIDES', name: 'GARLIC FRIES', description: 'Fries tossed in garlic sauce.', price: '$4.99' },
   { category: 'PIZZA', name: 'URBAN CHEESE PIZZA MINI', description: 'Personal-size cheese pizza.', price: '$5.99' },
   { category: 'PIZZA', name: 'URBAN VEG / CHICKEN CHEESE PIZZA MINI', description: 'Personal-size, veg or chicken.', price: '$6.99' },
-  { category: 'DRINKS', name: 'RED BULL', description: 'Energy drink, 250 ml can, served cold.', price: '$3.99' },
+  { category: 'DRINKS', name: 'COKE', description: 'Served cold.', price: '$1.50' },
+  { category: 'DRINKS', name: 'PEPSI', description: 'Served cold.', price: '$1.50' },
+  { category: 'DRINKS', name: 'SPRITE', description: 'Served cold.', price: '$1.50' },
+  { category: 'DRINKS', name: 'LIMCA', description: 'Lemon-lime soda, served cold.', price: '$1.99' },
+  { category: 'DRINKS', name: 'THUMS UP', description: 'Cola, served cold.', price: '$1.99' },
+  { category: 'DRINKS', name: 'RED BULL', description: 'Energy drink, served cold.', price: '$3.00' },
 ]
 const categories = ['ALL', 'SHAWARMA & WRAPS', 'RICE & FRIES', 'BURGERS', 'SNACKS & SIDES', 'PIZZA', 'DRINKS']
 const phone = 'tel:+19056734444'
