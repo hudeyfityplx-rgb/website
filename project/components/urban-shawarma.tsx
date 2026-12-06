@@ -8,6 +8,7 @@ const menuItems = [
   { category: 'SHAWARMA & WRAPS', name: 'REGULAR CHICKEN SHAWARMA', description: 'The full-size wrap, same build.', price: '$8.99' },
   { category: 'SHAWARMA & WRAPS', name: 'SMALL FALAFEL WRAP', description: 'Falafel fried to order, tahini and salad.', price: '$6.99' },
   { category: 'SHAWARMA & WRAPS', name: 'REGULAR FALAFEL WRAP', description: 'The full-size falafel wrap.', price: '$8.99' },
+  { category: 'SHAWARMA & WRAPS', name: 'BREAKFAST EGG WRAP', description: 'Scrambled egg in toasted pita with pickles, tomato, onion, turnip and garlic sauce.', price: '$4.99' },
   { category: 'RICE & FRIES', name: 'CHICKEN ON RICE / FRIES', description: 'Chicken over rice or fries, with sauces.', price: '$8.99' },
   { category: 'RICE & FRIES', name: 'FALAFEL ON RICE / FRIES', description: 'Falafel over rice or fries, with sauces.', price: '$9.99' },
   { category: 'BURGERS', name: 'CHICKEN BURGER / WAFFLE CHICKEN BURGER', description: 'Add cheese for $0.99.', price: '$5.99' },
