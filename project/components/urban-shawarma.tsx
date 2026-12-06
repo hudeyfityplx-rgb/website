@@ -8,6 +8,7 @@ const menuItems = [
   { category: 'SHAWARMA & WRAPS', name: 'REGULAR CHICKEN SHAWARMA', description: 'The full-size wrap, same build.', price: '$8.99' },
   { category: 'SHAWARMA & WRAPS', name: 'SMALL FALAFEL WRAP', description: 'Falafel fried to order, tahini and salad.', price: '$6.99' },
   { category: 'SHAWARMA & WRAPS', name: 'REGULAR FALAFEL WRAP', description: 'The full-size falafel wrap.', price: '$8.99' },
+  { category: 'SHAWARMA & WRAPS', name: 'BREAKFAST EGG WRAP', description: 'Scrambled egg in toasted pita with pickles, tomato, onion, turnip and garlic sauce.', price: '$4.99' },
   { category: 'RICE & FRIES', name: 'CHICKEN ON RICE / FRIES', description: 'Chicken over rice or fries, with sauces.', price: '$8.99' },
   { category: 'RICE & FRIES', name: 'FALAFEL ON RICE / FRIES', description: 'Falafel over rice or fries, with sauces.', price: '$9.99' },
   { category: 'BURGERS', name: 'CHICKEN BURGER / WAFFLE CHICKEN BURGER', description: 'Add cheese for $0.99.', price: '$5.99' },
@@ -16,8 +17,14 @@ const menuItems = [
   { category: 'SNACKS & SIDES', name: 'GARLIC FRIES', description: 'Fries tossed in garlic sauce.', price: '$4.99' },
   { category: 'PIZZA', name: 'URBAN CHEESE PIZZA MINI', description: 'Personal-size cheese pizza.', price: '$5.99' },
   { category: 'PIZZA', name: 'URBAN VEG / CHICKEN CHEESE PIZZA MINI', description: 'Personal-size, veg or chicken.', price: '$6.99' },
+  { category: 'DRINKS', name: 'COKE', description: 'Served cold.', price: '$1.50' },
+  { category: 'DRINKS', name: 'PEPSI', description: 'Served cold.', price: '$1.50' },
+  { category: 'DRINKS', name: 'SPRITE', description: 'Served cold.', price: '$1.50' },
+  { category: 'DRINKS', name: 'LIMCA', description: 'Lemon-lime soda, served cold.', price: '$1.99' },
+  { category: 'DRINKS', name: 'THUMS UP', description: 'Cola, served cold.', price: '$1.99' },
+  { category: 'DRINKS', name: 'RED BULL', description: 'Energy drink, served cold.', price: '$3.00' },
 ]
-const categories = ['ALL', 'SHAWARMA & WRAPS', 'RICE & FRIES', 'BURGERS', 'SNACKS & SIDES', 'PIZZA']
+const categories = ['ALL', 'SHAWARMA & WRAPS', 'RICE & FRIES', 'BURGERS', 'SNACKS & SIDES', 'PIZZA', 'DRINKS']
 const phone = 'tel:+19056734444'
 
 function Header() {
